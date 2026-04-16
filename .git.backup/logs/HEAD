@@ -1,0 +1,31 @@
+0000000000000000000000000000000000000000 47adcca1e164f63b1c4136fd50f9cb4b6f131eb5 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776058785 +0800	clone: from https://github.com/permissionlesstech/bitchat-android.git
+47adcca1e164f63b1c4136fd50f9cb4b6f131eb5 8b9656ce6db11bcc563e5d757df8bc4774301e63 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776212117 +0800	commit: CarCQ v1.0: 频道功能前的完整基线
+8b9656ce6db11bcc563e5d757df8bc4774301e63 e1e72ab50d764ae3a63cfe517a319cb965d062df MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776218507 +0800	commit: fix: IdentityAnnouncement CHANNEL TLV type 0x05 (was 0x04, conflicted with GossipTLV)
+e1e72ab50d764ae3a63cfe517a319cb965d062df 482d3374113959622d887faa1f8f86da624cf735 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776221022 +0800	commit: perf: 优化 Mesh 时序参数（更快的发现和断开检测）
+482d3374113959622d887faa1f8f86da624cf735 854c270ece2d70fe1a062a2c185da19dc9075a52 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776239168 +0800	commit: feat: 波形指示器简化、方向箭头罗盘朝向修正、冷却期重复文字修复、文件整理
+854c270ece2d70fe1a062a2c185da19dc9075a52 dfb66d7da84d466ce81bb5e0ba066231cd6df991 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776240128 +0800	commit: refactor: 删除CarCQ未使用的广播消息类型（CHAT_MESSAGE/PRIVATE_MESSAGE/FILE_TRANSFER/READ_RECEIPT/VERIFY_*）
+dfb66d7da84d466ce81bb5e0ba066231cd6df991 bad051d511a2e5c9359bc79fdcf7893c279c835d MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776240701 +0800	commit: refactor: 删除sendDeliveryAck和cancelFileTransfer（CarCQ广播模式下永不触发）
+bad051d511a2e5c9359bc79fdcf7893c279c835d bad051d511a2e5c9359bc79fdcf7893c279c835d MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776295245 +0800	reset: moving to HEAD
+bad051d511a2e5c9359bc79fdcf7893c279c835d 482d3374113959622d887faa1f8f86da624cf735 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776295553 +0800	checkout: moving from main to v1.3-pre-broadcast-optimize
+482d3374113959622d887faa1f8f86da624cf735 bad051d511a2e5c9359bc79fdcf7893c279c835d MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776295681 +0800	checkout: moving from 482d3374113959622d887faa1f8f86da624cf735 to main
+bad051d511a2e5c9359bc79fdcf7893c279c835d 482d3374113959622d887faa1f8f86da624cf735 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776295681 +0800	reset: moving to v1.3-pre-broadcast-optimize
+482d3374113959622d887faa1f8f86da624cf735 2f565222953370fe721112bf0e2cfc4c5e2fd248 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776296510 +0800	commit: 优化peer发现/退出及时性：直连10s+多跳25s超时，清理周期5s
+2f565222953370fe721112bf0e2cfc4c5e2fd248 1eb472df49ff5b443835c04968f29425ca9d0054 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776297260 +0800	commit: fix(BLE): callback-driven write serialization to prevent fragment loss
+1eb472df49ff5b443835c04968f29425ca9d0054 dde860fcc8ad3586390d6871d5ecec3eeb0ecede MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776307819 +0800	commit: perf: 高速场景参数优化 — 超时时间缩短(P2P5s/多跳15s/清理3s/分片25s)
+dde860fcc8ad3586390d6871d5ecec3eeb0ecede 16c00d5b08aa3c450ccf0e31c4ef66002fae57ca MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776308221 +0800	commit: docs: 新增产品需求文档 PRD.md (v1.2)
+16c00d5b08aa3c450ccf0e31c4ef66002fae57ca f306192af82c984ed4443884bb84b94b631b679c MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776308927 +0800	commit: docs: 更新交接文档至 v1.3 — 整合高速场景参数优化、BLE分片回调驱动、Cooldown状态机、波形扫描动画等所有v1.2/v1.3改动
+f306192af82c984ed4443884bb84b94b631b679c c33f279530ebcbfe3543f0e60d64956ed71db976 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776313614 +0800	commit: docs: 新增技术设计文档 - 涵盖PTT状态机、BLE Mesh网络、语音模块、位置服务、协议设计等核心实现原理与算法
+c33f279530ebcbfe3543f0e60d64956ed71db976 e0c5bf5b23233e0b92d39d59f6a9c622678d4aab MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776315463 +0800	commit: feat: 方向箭头基于手机朝向计算相对方向
+e0c5bf5b23233e0b92d39d59f6a9c622678d4aab 64f18e724418a82a7e8c0f098e08bf001d9920da MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776315812 +0800	commit: fix: 方向改用GPS bearing，删除磁力计方案
+64f18e724418a82a7e8c0f098e08bf001d9920da b560701d7e1d3f99ac14154538650356ed1964e0 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776316248 +0800	commit: docs: 更新PRD/技术设计/交接文档 - GPS bearing相对方向
+b560701d7e1d3f99ac14154538650356ed1964e0 51f407afd45e7d0fe6c7ea1a3e5758a280c4ef7a MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776316687 +0800	commit: feat: 接收语音文件保留200条，超过删除最旧180条
+51f407afd45e7d0fe6c7ea1a3e5758a280c4ef7a f580d91d93ed7589b7a9c02faaecb934477e85df MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776316849 +0800	commit: revert: 移除sendVoiceFile中的录音文件删除
+f580d91d93ed7589b7a9c02faaecb934477e85df 8033b60b0a0068b8ad753f90786fe5ba37abf8be MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776317096 +0800	commit: feat: 录音文件也纳入200/180保留策略
+8033b60b0a0068b8ad753f90786fe5ba37abf8be b1f112d3f1d8e8a86d87dbf42369aca9a70507d2 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776317254 +0800	commit: feat: 头像文字规则改为中文显示第一个字，英文/数字显示首字符大写
+b1f112d3f1d8e8a86d87dbf42369aca9a70507d2 99b0892fd12dd4da9c932d160cb1b767a84c2426 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776317686 +0800	commit: fix: PTT提示音改用STREAM_MUSIC，修复华为手机无声
+99b0892fd12dd4da9c932d160cb1b767a84c2426 b178d3f19dc8c9971c4380f35afa189ffce31e9a MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776318128 +0800	commit: docs: 更新PRD v1.4、技术设计、HANDOVER v1.5
+b178d3f19dc8c9971c4380f35afa189ffce31e9a 0d5099d1feacf232658979ffeb77863627b34581 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776318618 +0800	commit: docs: 更新TODO - 明天工作内容记录
+0d5099d1feacf232658979ffeb77863627b34581 419af1b0851448d4b56fe0e297835d1279b00e4e MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776318900 +0800	commit: docs: 添加高速车载场景参数优化建议文档
+419af1b0851448d4b56fe0e297835d1279b00e4e a95ef567998a0d41a66fe0dfcbb54feff2795110 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776319724 +0800	commit: feat: 添加 RSSI 突变检测，信号瞬间下降 >15dBm 快速清理 peer
+a95ef567998a0d41a66fe0dfcbb54feff2795110 162211fabdf7bc077f0d160b89e9db8e90aee6cb MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776320877 +0800	commit: feat: GPS 位置嵌入 ANNOUNCE，减少单独 LOCATION_UPDATE 包
+162211fabdf7bc077f0d160b89e9db8e90aee6cb aa10c27fb18b6f90b0325c14157f36f5453cefa7 MacBookClaw <qm4ss5n7hv@privaterelay.appleid.com> 1776325256 +0800	commit: v0.6: 日志错误修复 + 文档更新 (ANNOUNCE周期30s→5s, RSSI突变检测移除)

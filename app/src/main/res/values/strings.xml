@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CarCQ</string>
+
+    <!-- Battery Optimization -->
+    <string name="battery_optimization_not_required">Battery Optimization Not Required</string>
+    <string name="battery_optimization_not_supported_message">Your device doesn\'t require battery optimization settings. CarCQ will run normally.</string>
+    <string name="battery_optimization_success_message">CarCQ can run reliably in the background</string>
+    <string name="battery_optimization_skip">Skip for Now</string>
+    <string name="battery_optimization_detected_title">battery optimization detected</string>
+    <string name="battery_optimization_enabled_title">Battery Optimization Enabled</string>
+    <string name="battery_optimization_explanation_short">CarCQ needs to run in the background to maintain mesh connections. battery optimization can interrupt these connections.</string>
+    <string name="battery_optimization_disabled_title">battery optimization disabled</string>
+    <string name="battery_benefits_short">• reliable message delivery\n• maintains mesh connectivity\n• prevents connection drops</string>
+    <string name="benefits_of_disabling">Benefits of Disabling</string>
+    <string name="disable_battery_optimization">Disable Battery Optimization</string>
+    <string name="cd_battery_optimization">Battery Optimization</string>
+    <string name="cd_benefits">Benefits</string>
+    <string name="cd_checking_battery_optimization">Checking Battery Optimization</string>
+    <string name="cd_not_supported_battery_optimization">Battery Optimization Not Supported</string>
+
+    <!-- Mesh Service -->
+    <string name="mesh_service_channel_name">Mesh Background Service</string>
+    <string name="mesh_service_channel_desc">Keeps the Bluetooth mesh running in the background</string>
+    <string name="mesh_service_notification_content">Mesh running — %1$d peers</string>
+    <string name="notification_action_quit_CarCQ">Quit CarCQ</string>
+
+    <!-- Onboarding -->
+    <string name="about_tagline">decentralized mesh messaging with end-to-end encryption</string>
+    <string name="background_location_explanation">Android recommends background location so CarCQ can scan for nearby devices while the app is not open. This keeps the mesh alive after reboot.</string>
+    <string name="background_location_needs_bullets">- scan for nearby devices while the app is closed\n- reconnect after reboot\n- keep the mesh running in the background</string>
+    <string name="background_location_needs_for">CarCQ uses background location for:</string>
+    <string name="background_location_privacy_note">We NEVER collect or store your location. Your privacy is safe.</string>
+    <string name="background_location_required_subtitle">optional, improves mesh reliability</string>
+    <string name="background_location_required_title">Background Location Recommended</string>
+    <string name="background_location_settings_tip">When settings opens, choose \"Allow all the time\".</string>
+    <string name="bluetooth_needs_bullets">• Discover nearby users\n• Create mesh network connections\n• Send and receive messages\n• Work without internet or servers</string>
+    <string name="bluetooth_needs_for">CarCQ needs Bluetooth to:</string>
+    <string name="bluetooth_not_supported">Bluetooth Not Supported</string>
+    <string name="bluetooth_required">Bluetooth Required</string>
+    <string name="bluetooth_unsupported_explanation">This device doesn\'t support Bluetooth Low Energy (BLE), which is required for CarCQ to function.\n\nCarCQ needs BLE to create mesh networks and communicate with nearby devices without internet.</string>
+    <string name="cd_bluetooth">Bluetooth</string>
+    <string name="cd_error">Error</string>
+    <string name="cd_location_services">Location Services</string>
+    <string name="cd_privacy">Privacy</string>
+    <string name="cd_privacy_protected">Privacy Protected</string>
+    <string name="check_again">Check Again</string>
+    <string name="checking_bluetooth_status">Checking Bluetooth status...</string>
+    <string name="checking_location_services">Checking location services...</string>
+    <string name="continue_btn">Continue</string>
+    <string name="dot">.</string>
+    <string name="enable_bluetooth">Enable Bluetooth</string>
+    <string name="grant_background_location">Allow Background Location</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="initializing_mesh_network">Initializing mesh network</string>
+    <string name="location_explanation">CarCQ does NOT track your location.\n\nLocation services are required for Bluetooth scanning and for the Geohash chat feature.</string>
+    <string name="location_needs_bullets">• Bluetooth device scanning\n• Discovering nearby users on mesh network\n• Geohash chat feature\n• No tracking or location collection</string>
+    <string name="location_needs_for">CarCQ needs location services for:</string>
+    <string name="location_services_required">Location Services Required</string>
+    <string name="location_services_unavailable">Location Services Unavailable</string>
+    <string name="location_unavailable_explanation">Location services are not available on this device. This is unusual as location services are standard on Android devices.\n\nCarCQ needs location services for Bluetooth scanning to work properly (Android requirement). Without this, the app cannot discover nearby users.</string>
+    <string name="open_location_settings">Open Location Settings</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="perm_background_location_desc">Recommended to scan for nearby devices while the app is in the background</string>
+    <string name="perm_background_location_system">Allow background location access</string>
+    <string name="permissions_header">permissions</string>
+    <string name="privacy_bullets">• no tracking or data collection\n• Bluetooth mesh chats are fully offline\n• Geohash chats use the internet</string>
+    <string name="privacy_first">Privacy First</string>
+    <string name="privacy_protected">Your Privacy is Protected</string>
+    <string name="setting_up_bluetooth">Setting up Bluetooth mesh networking...</string>
+    <string name="setup_not_complete">Setup Not Complete</string>
+    <string name="should_take_seconds">This should only take a few seconds</string>
+    <string name="try_again">Try Again</string>
+    <string name="warning_emoji">⚠️</string>
+</resources>
